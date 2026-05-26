@@ -1,0 +1,9 @@
+.root {
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.sectionLoader {
+  height: 400px;
+  background: var(--bg-primary);
+}
